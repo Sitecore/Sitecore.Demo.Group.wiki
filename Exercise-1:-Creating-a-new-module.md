@@ -1,5 +1,7 @@
 # Exercise 1
 
+In this exercise we will create a new feature module in Visual Studio
+
 ## Creating a new Feature Module
 
 The following steps are required for creating the Events module in Visual studio:
