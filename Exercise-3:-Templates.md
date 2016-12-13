@@ -15,7 +15,6 @@ In this exercise we create the data model for the feature module and wire it up 
     1. Add default values
         * Set $name on all title fields
 2. In Visual Studio feature project:
-    1. Reference "/lib/Sitecore/Sitecore.Kernel.dll"
     1. Create "Templates.cs" in the root of the feature module
     1. Add the template and field constants. [See this file](https://github.com/Sitecore/Sitecore.Demo.Group/blob/feature/events/src/Feature/Events/code/Templates.cs)
 3. Under /templates in Sitecore:
