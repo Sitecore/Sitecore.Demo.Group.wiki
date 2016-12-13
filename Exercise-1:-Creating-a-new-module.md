@@ -26,8 +26,14 @@ The following steps are required for creating the Events module in Visual studio
     1. Open properties for the web.config and /views/web.config files
     2. Set “Build Action” to “None”
 6. Add configuration files
-    1. Under App_Config create the “Feature” folder
-    1. Add the file “Feature.Events.config”
+    1. Under the App_Config/Include create the “Feature” folder
+7. Add Sitecore Kernel NuGet reference
+    1. Right-click the project and select "Manage NuGet Packages"
+    1. Change package source to the Sitecore NuGet feed
+        1. See https://doc.sitecore.net/sitecore_experience_platform/developing/developing_with_sitecore/sitecore_public_nuget_packages_faq
+    1. Click Browse 
+    1. Find and install Sitecore.Kernel.NoReferences version 8.2.160729
+    1. Find and install Sitecore.Mvc.NoReferences version 8.2.160729
 7. Set publish options
     1. Copy the “/Properties/PublishProfiles” folder from the Project/Sitecore.Demo.Group project
 8. Publish the project
