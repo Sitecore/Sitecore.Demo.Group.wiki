@@ -1,3 +1,9 @@
+# Exercise 6
+
+In this exercise, we will add an additional site to the solution to support a complex multi-site and multi-language scenario.
+
+## Adding an additional site
+
 * Create new language: swedish: sv-SE
  - discuss the ability to create multi-language sites in Habitat (show supported languages on site root)
 
