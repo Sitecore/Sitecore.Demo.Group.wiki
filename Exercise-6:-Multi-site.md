@@ -8,35 +8,40 @@ In this exercise, we will add an additional site to the solution to support a co
    * Create new language: swedish: `sv-SE`
 1. Switch to Swedish in the Language selector in Sitecore
 1. Move to `/Sitecore/Content/Group`
-    1. Create new Home page "Sweden" under /Sitecore/Content/Group
-        - Update fields with swedish text
+    1. Create new Home page "Sweden" under `/Sitecore/Content/Group`
+        - Update fields with Swedish text
     1. Verify that the site is visible on http://group.dev.local/sv-SE/Sweden
-1. Add Swedish version to /Sitecore/Content/Group
+1. Add Swedish version to `/Sitecore/Content/Group`
     1. Update fields
     1. Verify that the site is ok on http://group.dev.local/sv-SE/Sweden
 1. Setup Site definition and IIS binding
-    1. Create hosts file domain: sweden.dev.local
-    1. Create IIS binding: sweden.dev.local
-    1. Add <site> to /App_Config/Include/Project/Sitecore.Demo.Group.config
-        - copy <site name='group'>
-        - set name="sweden"
-        - set targetHostName="sweden.$(rootHostName)"
-	- set startItem="/Sweden"
-        - set hostName="sweden"
-        - set language="sv-SE"
-    1. Add <site> to /App_Config/Include/Project/z.Sitecore.Demo.Group.DevSettings.config
-        - copy <site name='group'>
-        - set name="sweden"
+    1. Create hosts file domain: `sweden.dev.local`
+    1. Create IIS binding: `sweden.dev.local`
+    1. Add <site> to `/App_Config/Include/Project/Sitecore.Demo.Group.config`
+        - copy `<site name='group'>`
+        - set `name="sweden"`
+        - set `targetHostName="sweden.$(rootHostName)"`
+	- set `startItem="/Sweden"`
+        - set `hostName="sweden"`
+        - set `language="sv-SE"`
+    1. Add `<site>` to `/App_Config/Include/Project/z.Sitecore.Demo.Group.DevSettings.config`
+        - copy `<site name='group'>`
+        - set `name="sweden"`
     1. Verify that the site is ok on http://sweden.dev.local
-        * Use the Site menu to navigate between the swedish and english site
+        * Use the Site menu to navigate between the Swedish and English site
 1. Create Swedish Dictionary texts
-    1. Add the following to <site name='sweden'> in /App_Config/Include/Project/z.Sitecore.Demo.Group.DevSettings.config
+    1. Locate the `/sitecore/content/group/global/dictionary`
+    1. Add the following to `<site name='sweden'>` in `/App_Config/Include/Project/z.Sitecore.Demo.Group.DevSettings.config`
         * `<patch:attribute name="dictionaryAutoCreate">true</patch:attribute>`
- - Navigate to sweden.dev.local
- - See the dictionary items automatically creating
-* Copy final layout from /Sitecore/Content/Group/Home to /Sitecore/Content/Group/Sweden
-* Move /Sitecore/Content/Group/Home/_Local to Global
-* Translate teasers
-* Clone About and Operations
-* Change settings on /sitecore/content/Group/Settings/Datasources/pageteaser
-* Change datasources on front page operations
+    1. Navigate to sweden.dev.local
+    1. Move to `/sitecore/content/group/global/dictionary` and see that the items are created
+        * Translate texts
+1. Setup Home Page presentation
+    1. Copy final layout from `/Sitecore/Content/Group/Home` to `/Sitecore/Content/Group/Sweden`
+    1. Move `/Sitecore/Content/Group/Home/_Local` to `Global`
+    1. Translate teasers
+1. Clone pages to Swedish site
+    1. Clone About and Operations from `/sitecore/content/Group/Home`
+    1. Create Swedish page versions
+    1. Change settings on `/sitecore/content/Group/Settings/Datasources/pageteaser`
+    1. Change datasources on front page Operations
