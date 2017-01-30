@@ -36,7 +36,6 @@ In this exercise, we will create the renderings which shows the feature content 
         * Add the following renderings:
             * renderings/feature/Events/Event Content (placeholder: /page-layout/section/col-wide-1)
             * renderings/feature/Events/Venue (placeholder: /page-layout/section/col-narrow-1)
-            * renderings/feature/Events/Map (placeholder: /page-layout/section/col-narrow-1)
         * Open the component properties on the Map rendering
             * Set "Zoom Level" to 15
     1. Open the presentation details for the "News List" page type
