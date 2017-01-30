@@ -24,7 +24,6 @@ In this exercise we create the data model for the feature module and wire it up 
             * templates/feature/metadata/_PageMetadata
             * templates/feature/social/_OpenGraph
             * templates/foundation/indexing/_IndexedItem
-            * templates/feature/maps/_MapPoint
             * templates/feature/events/_Event
         * Set the icon to "/Applications/32x32/history.png"
         * Add default values
