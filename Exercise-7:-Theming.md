@@ -20,4 +20,6 @@ In this exercise we will investigate how to set up a new theme for a project mod
     1. Change the Theme field to "Sweden"
 1. Override the stylesheet
     1. In Visual Studio create a new folder `/Project/Sitecore.Demo.Group/styles/Sweden`
-    1. In this folder create the files `_fonts.scss`, `_variables.scss` and `_overrides.scss`
+    1. In this folder create the files (see link for example content):
+        * [_fonts.scss](https://github.com/Sitecore/Sitecore.Demo.Group/blob/feature/multi-site/src/Project/Group/code/styles/sweden/_fonts.scss)
+    1. Import the files into the `Sweden.scss` file
