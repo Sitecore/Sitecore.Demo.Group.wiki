@@ -22,4 +22,8 @@ In this exercise we will investigate how to set up a new theme for a project mod
     1. In Visual Studio create a new folder `/Project/Sitecore.Demo.Group/styles/Sweden`
     1. In this folder create the files (see link for example content):
         * [_fonts.scss](https://github.com/Sitecore/Sitecore.Demo.Group/blob/feature/multi-site/src/Project/Group/code/styles/sweden/_fonts.scss)
+        * [_overrides.scss](https://github.com/Sitecore/Sitecore.Demo.Group/blob/feature/multi-site/src/Project/Group/code/styles/sweden/_overrides.scss)
+        * [_variables.scss](https://github.com/Sitecore/Sitecore.Demo.Group/blob/feature/multi-site/src/Project/Group/code/styles/sweden/_variables.scss)
     1. Import the files into the `Sweden.scss` file
+        * [sweden.scss](https://github.com/Sitecore/Sitecore.Demo.Group/blob/feature/multi-site/src/Project/Group/code/styles/sweden.scss)
+    2. Reload the sweden.dev.local site and see the new visual theme
