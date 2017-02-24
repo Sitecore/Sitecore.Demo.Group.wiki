@@ -22,7 +22,7 @@ The following steps are required for creating the Events module in Visual studio
     1. In the project properties set the assembly name and namespace to “Sitecore.Feature.Events”
     1. Update the project to ASP.NET 4.6
     1. Delete the App_Data, App_Start and Global.asax files and folders
-5. The web.config to not be published with the project
+5. Ensure the web.config is not published with the project
     1. Open properties for the web.config and /views/web.config files
     2. Set “Build Action” to “None”
 6. Add configuration files
