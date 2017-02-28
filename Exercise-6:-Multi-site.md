@@ -27,6 +27,7 @@ In this exercise, we will add an additional site to the solution to support a co
     1. Add `<site>` to `/App_Config/Include/Project/z.Sitecore.Demo.Group.DevSettings.config`
         - copy `<site name='group'>`
         - set `name="sweden"`
+    1. Run the default gulp task.
     1. Verify that the site is ok on http://sweden.dev.local
         * Use the Site menu to navigate between the Swedish and English site
 1. Create Swedish Dictionary texts
