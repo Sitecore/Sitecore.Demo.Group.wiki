@@ -9,7 +9,7 @@ In this exercise, we will add the ability to add a map location to an event, whi
         * `templates/feature/maps/_MapPoint`
 1. Open the presentation details for the "Event" page type
     1. Add the following renderings:
-        * `renderings/feature/Events/Map` (placeholder: /page-layout/section/col-narrow-1)
+        * `renderings/feature/Maps` (placeholder: /page-layout/section/col-narrow-1)
     1. Open the component properties on the Map rendering
         * Set "Zoom Level" to 15
 1. In Sitecore open `/sitecore/content/Group/Home/Events`
