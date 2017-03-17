@@ -1,6 +1,8 @@
 # Exercise 1
 
-In this exercise we will create a new feature module in our solution. Modules are a conceptual grouping of all assets related to a single business requirement. When working in a Helix solution, you will create modules to contain all of these assets by following the steps we walk through in this exercise, leveraging Visual Studio and File Explorer. 
+In this exercise we will create a new feature module in our solution. 
+
+Modules are a conceptual grouping of all assets related to a single business requirement. When working in a Helix solution, you will create modules to contain all of these assets by following the steps we walk through in this exercise, leveraging Visual Studio and File Explorer. 
 
 ## Creating a new Feature Module
 
