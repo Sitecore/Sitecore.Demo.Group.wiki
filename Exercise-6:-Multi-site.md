@@ -18,17 +18,17 @@ In this exercise, we will add an additional site to the solution to support a co
     1. Create hosts file domain: `sweden.dev.local`
     1. Create IIS binding: `sweden.dev.local`
     1. Add <site> to `/App_Config/Include/Project/Sitecore.Demo.Group.config`
-        - copy `<site name='group'>`
+        - duplicate the `<site name='group'>` node
         - set `name="sweden"`
         - set `targetHostName="sweden.$(rootHostName)"`
 	- set `startItem="/Sweden"`
         - set `hostName="sweden"`
         - set `language="sv-SE"`
     1. Add `<site>` to `/App_Config/Include/Project/z.Sitecore.Demo.Group.DevSettings.config`
-        - copy `<site name='group'>`
+        - duplicate the `<site name='group'>` section
         - set `name="sweden"`
     1. Run the default gulp task.
-    1. Verify that the site is ok on http://sweden.dev.local
+    1. Verify that the site is visible on http://sweden.dev.local
         * Use the Site menu to navigate between the Swedish and English site
 1. Create Swedish Dictionary texts
     1. Locate the `/sitecore/content/group/global/dictionary`
@@ -36,13 +36,14 @@ In this exercise, we will add an additional site to the solution to support a co
         * `<patch:attribute name="dictionaryAutoCreate">true</patch:attribute>`
     1. Navigate to sweden.dev.local
     1. Move to `/sitecore/content/group/global/dictionary` and see that the items are created
-        * Translate texts
+        * Navigate to the Dictionary Entries under each Dictionary Folder
+        * For each Dictionary Entry, add Swedish text to the Swedish version of the item.
 1. Setup Home Page presentation
     1. Copy final layout from `/Sitecore/Content/Group/Home` to `/Sitecore/Content/Group/Sweden`
     1. Move `/Sitecore/Content/Group/Home/_Local` to `Global`
-    1. Translate teasers
+    1. Add Swedish language content to the Teasers in /Sitecore/Content/Global/Teasers
 1. Clone pages to Swedish site
     1. Clone About and Operations from `/sitecore/content/Group/Home`
     1. Create Swedish page versions
     1. Change settings on `/sitecore/content/Group/Settings/Datasources/pageteaser`
-    1. Change datasources on front page Operations
+    1. Change datasources on the Operations page
