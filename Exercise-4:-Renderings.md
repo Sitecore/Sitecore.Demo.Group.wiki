@@ -14,7 +14,7 @@ In this exercise, we will create the renderings to show the feature content and 
     2. Under /Views/Events, create following razor views:
         * EventContent.cshtml - [See content](https://github.com/Sitecore/Sitecore.Demo.Group/blob/feature/events/src/Feature/Events/code/Views/Events/EventContent.cshtml)
         * Venue.cshtml - [See content](https://github.com/Sitecore/Sitecore.Demo.Group/blob/feature/events/src/Feature/Events/code/Views/Events/Venue.cshtml)
-        * EventList.cshtml - [See content] (https://github.com/Sitecore/Sitecore.Demo.Group/blob/feature/events/src/Feature/Events/code/Views/Events/EventList.cshtml)
+        * EventList.cshtml - [See content](https://github.com/Sitecore/Sitecore.Demo.Group/blob/feature/events/src/Feature/Events/code/Views/Events/EventList.cshtml)
     3. Publish the project to the website
 2. Under /layout in Sitecore 
     1. Create the following view renderings under `/sitecore/layout/renderings/feature/events`
