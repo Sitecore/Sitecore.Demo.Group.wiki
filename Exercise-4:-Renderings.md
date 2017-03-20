@@ -1,6 +1,6 @@
 # Exercise 4
 
-In this exercise, we will create the renderings which shows the feature content as well as configure the overall page layouts for the new page types.
+In this exercise, we will create the renderings to show the feature content and configure the overall page layouts for the new page types.
 
 ## Configuring Renderings for feature modules
 
@@ -17,14 +17,14 @@ In this exercise, we will create the renderings which shows the feature content 
         * EventList.cshtml - [See content] (https://github.com/Sitecore/Sitecore.Demo.Group/blob/feature/events/src/Feature/Events/code/Views/Events/EventList.cshtml)
     3. Publish the project to the website
 2. Under /layout in Sitecore 
-    1. Create the following renderings under `/sitecore/layout/renderings/feature/events`
+    1. Create the following view renderings under `/sitecore/layout/renderings/feature/events`
         * Event Content
             * Set the Path to `/views/events/eventcontent.cshtml`
         * Venue
             * Set the Path to `/views/events/venue.cshtml`
         * Event List
             * Set the Path to `/views/events/eventlist.cshtml`
-3. In Sitecore, under `/sitecore/templates/project/group`
+3. In Sitecore, under `/sitecore/templates/project/group/Page Types`
     1. Open the presentation details for the "Article" page type
         * Click "Copy To" on the shared layout for the default device
         * Select the "Event" page type as the target
