@@ -6,11 +6,11 @@ In this exercise, we will create the renderings to show the feature content and 
 
 1. In the feature module project in Visual Studio 
     1. Add the following references: 
-        * Sitecore.Kernel
-        * Sitecore.Mvc
-        * Sitecore.Foundation.Dictionary
-        * Sitecore.Foundation.SitecoreExtensions
-        * Sitecore.Foundation.Alerts
+        * Sitecore.Kernel (referenced via NuGet)
+        * Sitecore.Mvc (referenced via NuGet)
+        * Sitecore.Foundation.Dictionary (available in the /lib folder of your Sitecore.Demo.Group folder)
+        * Sitecore.Foundation.SitecoreExtensions (available in the /lib folder of your Sitecore.Demo.Group folder)
+        * Sitecore.Foundation.Alerts (available in the /lib folder of your Sitecore.Demo.Group folder)
     2. Under /Views/Events, create following razor views:
         * EventContent.cshtml - [See content](https://github.com/Sitecore/Sitecore.Demo.Group/blob/feature/events/src/Feature/Events/code/Views/Events/EventContent.cshtml)
         * Venue.cshtml - [See content](https://github.com/Sitecore/Sitecore.Demo.Group/blob/feature/events/src/Feature/Events/code/Views/Events/Venue.cshtml)
