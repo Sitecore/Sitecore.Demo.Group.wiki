@@ -25,7 +25,7 @@ In this exercise, we will create the renderings to show the feature content and 
         * Event List
             * Set the Path to `/views/events/eventlist.cshtml`
 3. In Sitecore, under `/sitecore/templates/project/group/Page Types`
-    1. Open the presentation details for the "Article" page type
+    1. Open the presentation details of the Standard Values for the "Article" page type
         * Click "Copy To" on the shared layout for the default device
         * Select the "Event" page type as the target
     1. Open the presentation details for the "Event" page type
@@ -36,7 +36,7 @@ In this exercise, we will create the renderings to show the feature content and 
         * Add the following renderings:
             * renderings/feature/Events/Event Content (placeholder: /page-layout/section/col-wide-1)
             * renderings/feature/Events/Venue (placeholder: /page-layout/section/col-narrow-1)
-    1. Open the presentation details for the "News List" page type
+    1. Open the presentation details of the Standard Values for the "News List" page type
         * Click "Copy To" on the shared layout for the default device
         * Select the "Event List" page type as the target
     2. Copy layout from News List to Event List
