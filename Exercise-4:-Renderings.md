@@ -30,7 +30,7 @@ In this exercise, we will create the renderings to show the feature content and 
         * Select the "Event" page type as the target
     1. Open the presentation details for the "Event" page type
         * Remove the following renderings:
-            * Page Header Image
+            * Page Image Header 
             * Page Title
             * Page Body
         * Add the following renderings:
