@@ -14,7 +14,7 @@ In this exercise we create the data model for the Events feature module and wire
         * Venue: single-line text
         * Venue Address: multi-line text
     1. Add default values
-        * Set the Default Value of the Title field to "$name".
+        * Set the Default Value of the Title and Browser Title fields to "$name".
 2. In Visual Studio feature project:
     1. Create a new class, "Templates.cs", in the root of the feature module (Feature/Events/Sitecore.Feature.Events)
     1. Add the template and field constants. [See this file](https://github.com/Sitecore/Sitecore.Demo.Group/blob/feature/events/src/Feature/Events/code/Templates.cs)
