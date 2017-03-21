@@ -28,7 +28,7 @@ In this exercise, we will create the renderings to show the feature content and 
     1. Open the presentation details of the Standard Values for the "Article" page type
         * Click "Copy To" on the shared layout for the default device
         * Select the "Event" page type as the target
-    1. Open the presentation details for the "Event" page type
+    1. Open the presentation details for the "Event" page type's Standard Values
         * Remove the following renderings:
             * Page Image Header 
             * Page Title
@@ -40,7 +40,7 @@ In this exercise, we will create the renderings to show the feature content and 
         * Click "Copy To" on the shared layout for the default device
         * Select the "Event List" page type as the target
     2. Copy layout from News List to Event List
-        * Remove the following renderings:
+        * Remove the following renderings from Event List's Standard Values:
             * News List
         * Add the following renderings:
             * renderings/feature/Events/Event List (placeholder: /page-layout/section/col-huge)
