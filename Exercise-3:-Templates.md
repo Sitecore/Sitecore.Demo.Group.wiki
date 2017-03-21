@@ -27,7 +27,7 @@ In this exercise we create the data model for the Events feature module and wire
             * templates/feature/social/_OpenGraph
             * templates/foundation/assets/_PageAssets
             * templates/foundation/indexing/_IndexedItem
-        * Set the icon to "/Applications/32x32/history.png"
+        * Set the icon to "Applications/32x32/history.png"
     2. Create a "Event List" page type template by duplicating the "News List Page Type"
         * Add the following base templates
             * templates/feature/metadata/_PageMetadata
@@ -36,7 +36,7 @@ In this exercise we create the data model for the Events feature module and wire
             * templates/feature/social/_OpenGraph
             * templates/foundation/assets/_PageAssets
             * templates/foundation/indexing/_IndexedItem
-        * Set the icon to "/Applications/32x32/folder_time.png"
+        * Set the icon to "Applications/32x32/folder_time.png"
         * Add default values
             * Configure insert options on Event List's Standard Values and add the "Event" page type
     3. Configure insert options on standard values on the "Home" template
