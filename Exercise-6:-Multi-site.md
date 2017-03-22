@@ -12,7 +12,7 @@ In this exercise, we will add an additional site to the solution to support a co
         - Update fields with Swedish text
     1. Verify that the site is visible on http://group.dev.local/sv-SE/Sweden
 1. Add Swedish version to `/Sitecore/Content/Group`
-    1. Update fields
+    1. Update fields, ensuring a theme is selected.
     1. Verify that the site is ok on http://group.dev.local/sv-SE/Sweden
 1. Setup Site definition and IIS binding
     1. Create hosts file domain: `sweden.dev.local`
