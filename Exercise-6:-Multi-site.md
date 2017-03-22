@@ -17,14 +17,14 @@ In this exercise, we will add an additional site to the solution to support a co
 1. Setup Site definition and IIS binding
     1. Create hosts file domain: `sweden.dev.local`
     1. Create IIS binding: `sweden.dev.local`
-    1. Add <site> to `/App_Config/Include/Project/Sitecore.Demo.Group.config`
+    1. Add <site> to `/App_Config/Include/Project/Sitecore.Demo.Group.config` in the Sitecore.Demo.Group project.
         - duplicate the `<site name='group'>` node
         - set `name="sweden"`
         - set `targetHostName="sweden.$(rootHostName)"`
-	- set `startItem="/Sweden"`
+        - set `startItem="/Sweden"`
         - set `hostName="sweden"`
         - set `language="sv-SE"`
-    1. Add `<site>` to `/App_Config/Include/Project/z.Sitecore.Demo.Group.DevSettings.config`
+    1. Add `<site>` to `/App_Config/Include/Project/z.Sitecore.Demo.Group.DevSettings.config` in the Sitecore.Demo.Group project.
         - duplicate the `<site name='group'>` section
         - set `name="sweden"`
     1. Run the default gulp task.
