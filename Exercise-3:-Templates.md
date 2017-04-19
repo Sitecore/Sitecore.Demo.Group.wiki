@@ -46,3 +46,4 @@ In this exercise we create the data model for the Events feature module and wire
         * Use the "Event List" template
         * Make sure the Title and Navigation Title fields are populated with "Events"
     2. Create some test events under the newly created event list page
+4. Serialize your changes by running the Sync Unicorn task in Task Runner Explorer
