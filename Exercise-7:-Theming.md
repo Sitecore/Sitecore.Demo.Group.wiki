@@ -17,7 +17,7 @@ In this exercise we will investigate how to set up a new theme for a project mod
     1. Open the template `/sitecore/templates/project/group/page types/home`
     1. In the Base Templates field add the template `/sitecore/templates/foundation/assets/_HasTheme`
     1. Go to `/sitecore/content/group/Sweden`
-    1. Change the Theme field to "Sweden"
+    1. On the Sweedish Language Version of the item, change the Theme field to "Sweden"
 1. Override the stylesheet
     1. In Visual Studio create a new folder `/Project/Sitecore.Demo.Group/styles/Sweden`
     1. In this folder create the files (see link for example content):
