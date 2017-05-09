@@ -43,5 +43,5 @@ In this exercise, we will create the renderings to show the feature content and 
         * Remove the following renderings from Event List's Standard Values:
             * News List
         * Add the following renderings:
-            * renderings/feature/Events/Event List (placeholder: /page-layout/section/col-huge)
+            * renderings/feature/Events/Event List (placeholder: col-huge)
 3. Open the group website and navigate to the "Events" page in the top menu
