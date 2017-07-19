@@ -35,8 +35,8 @@ In this exercise, we will add an additional site to the solution to support a co
     1. Add the following to `<site name='sweden'>` in `/App_Config/Include/Project/z.Sitecore.Demo.Group.DevSettings.config`
         * `<patch:attribute name="dictionaryAutoCreate">true</patch:attribute>`
     1. Publish the z.Sitecore.Demo.Group.DevSettings.config file
-    1. Navigate to sweden.dev.local
-    1. Move to `/sitecore/content/group/global/dictionary` and see that the items are created
+    1. In a new browser window (either an incognito window, or use a different browser altogether), navigate to sweden.dev.local
+    1. Switch back to your content editor browser window, and navigate to `/sitecore/content/group/global/dictionary` and see that the items are created
         * Navigate to the Dictionary Entries under each Dictionary Folder
         * For each Dictionary Entry, add Swedish text to the Swedish version of the item.
 1. Setup Home Page presentation
