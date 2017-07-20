@@ -41,6 +41,12 @@ In this exercise, we will add an additional site to the solution to support a co
         * For each Dictionary Entry, add Swedish text to the Swedish version of the item.
 1. Setup Home Page presentation
     1. Copy final layout from `/Sitecore/Content/Group/Home` to `/Sitecore/Content/Group/Sweden`
+        * In Content Editor, turn on Raw Values and Standard Fields from the _View_ tab.
+        * Select `/Sitecore/Content/Group/Home`, and copy the value from the Layout -> Final Renderings field.
+        * Select the `/Sitecore/Content/Group/Sweden` item
+        * Change the language to Swedish
+        * Paste value into the Layout -> Final Renderings field.
+        * turn off Raw Values and Standard Fields from the _View_ tab.
     1. Move `/Sitecore/Content/Group/Home/_Local` to `Global`
     1. Add Swedish language content to the Teasers in /Sitecore/Content/Group/Global/Teasers
 1. Clone pages to Swedish site
