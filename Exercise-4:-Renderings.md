@@ -27,7 +27,7 @@ In this exercise, we will create the renderings to show the feature content and 
 3. In Sitecore, under `/sitecore/templates/project/group/Page Types`
     1. Open the presentation details of the Standard Values for the "Article" page type
         * Click "Copy To" on the shared layout for the default device
-        * Select the "Event" page type as the target
+        * Select the "Event" page type as the target - (Create Standard Values for "Event" if it doesn't exists).
     1. Open the presentation details for the "Event" page type's Standard Values
         * Remove the following renderings:
             * Page Image Header 
