@@ -39,7 +39,7 @@ In this exercise, we will create the renderings to show the feature content and 
     1. Open the presentation details of the Standard Values for the "News List" page type
         * Click "Copy To" on the shared layout for the default device
         * Select the "Event List" page type as the target
-    2. Copy layout from News List to Event List
+    2. Modify the Event List presentation
         * Remove the following renderings from Event List's Standard Values:
             * News List
         * Add the following renderings:
