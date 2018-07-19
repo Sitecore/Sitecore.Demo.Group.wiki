@@ -10,7 +10,7 @@ The following steps are required for creating the Events module in Visual studio
 
 1. Open Windows File Explorer and navigate to c:/projects/sitecore.demo.group
     1. Create the following folder structure: /src/Feature/Events 
-2. Open Visual Studio 2015
+2. Open Visual Studio 2017
     1. Open the Habitat Group website solution from c:/projects/sitecore.demo.group
     1. Create a Solution folder in the root named “Feature”
     1.	Create a Solution folder in “Feature” named “Events”
