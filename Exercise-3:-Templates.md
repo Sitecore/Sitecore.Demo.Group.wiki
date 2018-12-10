@@ -17,7 +17,7 @@ In this exercise we create the data model for the Events feature module and wire
         * Set the Default Value of the Title field to "$name".
 2. In Visual Studio feature project:
     1. Create a new class, "Templates.cs", in the root of the feature module (Feature/Events/Sitecore.Feature.Events)
-    1. Add the template and field constants. [See this file](https://github.com/Sitecore/Sitecore.Demo.Group/blob/feature/events/src/Feature/Events/code/Templates.cs)
+    1. Add the template and field constants. [See this file](https://github.com/Sitecore/Sitecore.Demo.Group/blob/master/blob/Templates.cs)
     1. Update the IDs in the Templates.cs file to match the ID's of your template and fields.
 3. Under /templates in Sitecore:
     1. Create a new "Event" page type template under "/sitecore/templates/project/group/page types"
