@@ -34,8 +34,8 @@ The following steps are required for creating the Events module in Visual studio
     1. Change package source to the Sitecore NuGet feed (note: you may not need to change the source specifically if you have "All" sources selected)
         1. See https://doc.sitecore.com/developers/91/sitecore-experience-management/en/sitecore-public-nuget-feed-faq.html
     1. Click Browse 
-    1. Find and install Sitecore.Kernel, and select version 12.0.0 
-    1. Find and install Sitecore.Mvc, and select version 12.0.0
+    1. Find and install Sitecore.Kernel, and select version 3.0.0 
+    1. Find and install Sitecore.Mvc, and select version 3.0.0
 7. Set publish options
     1. Copy the **`/Properties/PublishProfiles`** folder from the Project/Sitecore.Demo.Group project into the same place in the Sitecore.Feature.Events project
 8. Publish the project (note -- we're using Gulp in this workshop to do publishing and deployment, not Web Deploy)
